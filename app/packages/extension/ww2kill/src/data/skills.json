@@ -1,0 +1,405 @@
+{
+  "skill": {
+    "ww2_fangkong": {
+      "connect": true
+    },
+    "ww2_jianyi": {
+      "connect": true
+    },
+    "ww2_yexin": {
+      "connect": true
+    },
+    "ww2_qiqiang": {
+      "connect": true
+    },
+    "ww2_saodang": {
+      "connect": true
+    },
+    "ww2_mianzui": {
+      "connect": true
+    },
+    "ww2_hongzha": {
+      "connect": true
+    },
+    "ww2_kongyuan": {
+      "connect": true
+    },
+    "ww2_weijiao": {
+      "connect": true
+    },
+    "ww2_diaoqian": {
+      "connect": true
+    },
+    "ww2_wenzhong": {
+      "connect": true
+    },
+    "ww2_zicai": {
+      "limited": true,
+      "connect": true
+    },
+    "ww2_shanji": {
+      "connect": true
+    },
+    "ww2_tieliu": {
+      "connect": true
+    },
+    "ww2_zhuzhou": {
+      "connect": true
+    },
+    "ww2_chutao": {
+      "locked": true,
+      "connect": true
+    },
+    "ww2_jiewei": {
+      "connect": true
+    },
+    "ww2_shenxian": {
+      "locked": true,
+      "connect": true
+    },
+    "ww2_mujian": {
+      "connect": true
+    },
+    "ww2_bushu": {
+      "limited": true,
+      "connect": true
+    },
+    "ww2_bairen": {
+      "connect": true
+    },
+    "ww2_touxi": {
+      "connect": true
+    },
+    "ww2_hetan": {
+      "connect": true
+    },
+    "ww2_xuedan": {
+      "connect": true
+    },
+    "ww2_jiekou": {
+      "connect": true
+    },
+    "ww2_kongbu": {
+      "connect": true
+    },
+    "ww2_shandong": {
+      "connect": true
+    },
+    "ww2_xiaozhong": {
+      "zhuSkill": true,
+      "connect": true
+    },
+    "ww2_suijing": {
+      "locked": true,
+      "connect": true
+    },
+    "ww2_yinmou": {
+      "connect": true
+    },
+    "ww2_baituan": {
+      "connect": true
+    },
+    "ww2_kuangwang": {
+      "connect": true
+    },
+    "ww2_kongxi": {
+      "locked": true,
+      "connect": true
+    },
+    "ww2_yuanzheng": {
+      "connect": true
+    },
+    "ww2_sishou": {
+      "connect": true
+    },
+    "ww2_haiya": {
+      "connect": true
+    },
+    "ww2_qingxi": {
+      "connect": true
+    },
+    "ww2_duzhan": {
+      "zhuSkill": true,
+      "connect": true
+    },
+    "ww2_gongjian": {
+      "connect": true
+    },
+    "ww2_yuanmou": {
+      "connect": true
+    },
+    "ww2_jiuhuo": {
+      "connect": true
+    },
+    "ww2_paoji": {
+      "connect": true
+    },
+    "ww2_renminzhanzheng": {
+      "locked": true,
+      "connect": true
+    },
+    "ww2_tongyizhanxian": {
+      "connect": true
+    },
+    "ww2_lunchijiuzhan": {
+      "connect": true
+    },
+    "ww2_quxianjiuguo": {
+      "connect": true
+    },
+    "ww2_qinshangongrong": {
+      "connect": true
+    },
+    "ww2_jianbi": {
+      "locked": true,
+      "connect": true
+    },
+    "ww2_qingye": {
+      "connect": true
+    },
+    "ww2_xuanyan": {
+      "connect": true
+    },
+    "ww2_zhaiquan": {
+      "locked": true,
+      "connect": true
+    },
+    "ww2_youbang": {
+      "zhuSkill": true,
+      "connect": true
+    },
+    "ww2_hongliu": {
+      "locked": true,
+      "connect": true
+    },
+    "ww2_mengjin": {
+      "locked": true,
+      "connect": true
+    },
+    "ww2_denglu": {
+      "connect": true
+    },
+    "ww2_xietiao": {
+      "connect": true
+    },
+    "ww2_hewei": {
+      "connect": true
+    },
+    "ww2_duduan": {
+      "locked": true,
+      "connect": true
+    },
+    "ww2_qitu": {
+      "connect": true
+    },
+    "ww2_dixi": {
+      "locked": true,
+      "connect": true
+    },
+    "ww2_bingjian": {
+      "zhuSkill": true,
+      "connect": true
+    },
+    "ww2_tiaoshu": {
+      "connect": true
+    },
+    "ww2_maojin": {
+      "connect": true
+    },
+    "ww2_yusui": {
+      "connect": true
+    },
+    "ww2_huitian": {
+      "locked": true,
+      "connect": true
+    },
+    "ww2_qinhuang": {
+      "zhuSkill": true,
+      "connect": true
+    },
+    "ww2_langqun": {
+      "connect": true
+    },
+    "ww2_yazhi": {
+      "locked": true,
+      "connect": true
+    },
+    "ww2_nixi": {
+      "connect": true
+    },
+    "ww2_jiemi": {
+      "connect": true
+    },
+    "ww2_benxi": {
+      "locked": true,
+      "connect": true
+    },
+    "ww2_hanhen": {
+      "locked": true,
+      "connect": true
+    },
+    "ww2_jiuwang": {
+      "limited": true,
+      "connect": true
+    },
+    "ww2_poxi": {
+      "locked": true,
+      "connect": true
+    }
+  },
+  "translate": {
+    "ww2_fangkong": "防空",
+    "ww2_fangkong_info": "若你未装备防具，当与你距离大于1的角色对你出【杀】时，你可以判定一次：若结果为红牌，视为打出一张【闪】；若为黑牌，则你仍可正常打出【闪】。",
+    "ww2_jianyi": "坚毅",
+    "ww2_jianyi_info": "你可将任意黑色手牌当做【谍报行动】使用。",
+    "ww2_yexin": "野心",
+    "ww2_yexin_info": "摸牌阶段，你可少摸一张牌；本回合你造成伤害后，摸X张牌（X为本回合你伤害过的角色数且不大于2）。",
+    "ww2_qiqiang": "骑墙",
+    "ww2_qiqiang_info": "若你在出牌阶段未造成伤害，可跳过弃牌阶段。",
+    "ww2_saodang": "扫荡",
+    "ww2_saodang_info": "当你成为【游击战】或【缴获】的目标时，可判定一次，若结果为黑牌，则使用者受到一点伤害。",
+    "ww2_mianzui": "免罪",
+    "ww2_mianzui_info": "在你的判定阶段，当你的判定牌生效前，你可以弃置一张与其花色相同的手牌，然后指定该判定结果的花色（点数不变）。",
+    "ww2_hongzha": "轰炸",
+    "ww2_hongzha_info": "摸牌阶段，你可以少摸一张牌。若如此做，本回合你使用【杀】可以额外指定一名目标。",
+    "ww2_kongyuan": "空援",
+    "ww2_kongyuan_info": "你的回合外，你可以将一张红桃手牌当【救】使用。",
+    "ww2_weijiao": "围剿",
+    "ww2_weijiao_info": "出牌阶段限一次，你可以指定一名手牌数超过你体力值的其他角色，令其展示一张手牌；若你将一张同花色手牌交给他，则其武将牌翻面。",
+    "ww2_diaoqian": "调遣",
+    "ww2_diaoqian_info": "出牌阶段，你可以与另一名同盟国角色交换一张手牌，交换时牌的正面朝下。每回合限用一次。",
+    "ww2_wenzhong": "稳重",
+    "ww2_wenzhong_info": "出牌阶段限一次，若你已装备武器，你可以将已装备的武器牌放回手牌，然后摸两张牌。若如此做，本回合你无法装备武器，且在回合结束阶段将武将牌翻面。",
+    "ww2_zicai": "自裁",
+    "ww2_zicai_info": "限定技，出牌阶段，若你的手牌数大于1，你可以将所有手牌交给一名攻击范围内的角色，再对一名你攻击范围内的角色造成两点伤害，然后自减四点体力。",
+    "ww2_shanji": "闪击",
+    "ww2_shanji_info": "锁定技，出牌阶段，当你的【杀】具有“装甲集群”效果时，目标选择一项：1.打出两张【闪】，否则受到2点伤害；2.打出一张【闪】，若如此做，此【杀】被抵消，然后受到你造成的1点伤害。",
+    "ww2_tieliu": "铁流",
+    "ww2_tieliu_info": "出牌阶段，你可将任意的非基本牌当做“装甲集群”使用。",
+    "ww2_zhuzhou": "助纣",
+    "ww2_zhuzhou_info": "当一名角色对另一名角色使用【杀】且后者打出一张【闪】时，你可以立即将一张手牌交给使用【杀】的角色。",
+    "ww2_chutao": "出逃",
+    "ww2_chutao_info": "当你体力为1且装备有防具或载具时，【杀】、【会战】和【炮火覆盖】对你无效，但【游击战】对你伤害+1。",
+    "ww2_jiewei": "解围",
+    "ww2_jiewei_info": "在你的回合外，当你或一名处于你攻击范围内的角色成为【杀】的目标时，你可以弃置一张手牌并进行判定：若结果为黑色，视为该角色打出一张【闪】；若结果为红色，该角色摸一张牌，然后此【杀】继续结算。",
+    "ww2_shenxian": "身先",
+    "ww2_shenxian_info": "你与其他角色的距离始终-1。",
+    "ww2_mujian": "母舰",
+    "ww2_mujian_info": "出牌阶段限一次，你可以将一张【杀】交给一名与你距离为1的其他角色。每当一名与你距离为1的其他角色需要打出【闪】时，你可以将一张【闪】交给该角色；每个响应事件限一次。",
+    "ww2_bushu": "部署",
+    "ww2_bushu_info": "回合开始阶段，你可以改变你在游戏桌上的位置。",
+    "ww2_bairen": "白刃",
+    "ww2_bairen_info": "出牌阶段限一次，若你有武器牌或武将牌正面朝上，你可以弃置一张武器牌，或将武将牌翻面；若如此做，本回合你使用的黑色【杀】不能被【闪】响应。",
+    "ww2_touxi": "偷袭",
+    "ww2_touxi_info": "摸牌阶段，你可以弃一张手牌并放弃摸牌，然后从至多两名角色的手牌里各抽取一张牌。锁定技，发动【偷袭】后，本回合出牌阶段中，你能使用的锦囊牌只有【焦土攻势】和【谍报行动】。",
+    "ww2_hetan": "和谈",
+    "ww2_hetan_info": "锁定技，当你体力值为1或没有手牌时，你不能成为【杀】或【会战】的目标。",
+    "ww2_xuedan": "血胆",
+    "ww2_xuedan_info": "出牌阶段限一次，当一名其他角色打出一张【闪】或使用【谍报行动】时，你可以弃两张相同花色的手牌或自减一点体力，对其造成一点伤害。",
+    "ww2_jiekou": "借口",
+    "ww2_jiekou_info": "出牌阶段限一次，若你手牌中有【杀】，你可以指定一名攻击范围包括你的其他角色。该角色选择一项：1.对你使用一张【杀】；2.你弃置一张【杀】，并选择视为对其使用【焦土攻势】或【会战】。",
+    "ww2_kongbu": "恐怖",
+    "ww2_kongbu_info": "出牌阶段限一次，你可以正面朝下弃一张手牌，并指定至多三名角色，令他们依次猜测这张牌的类型，猜错者减少一点体力，然后将你的武将牌翻面。",
+    "ww2_shandong": "煽动",
+    "ww2_shandong_info": "出牌阶段，可弃两张手牌，指定场上任意一名角色，该角色获得一个额外的回合，在此回合内该角色攻击范围无限，可以额外使用一张【杀】，其造成的所有伤害均以你为来源。每回合限用一次。",
+    "ww2_xiaozhong": "效忠",
+    "ww2_xiaozhong_info": "其他德国角色可以替你承受伤害，若如此做，该角色必须弃两张牌，然后摸一张牌。",
+    "ww2_suijing": "绥靖",
+    "ww2_suijing_info": "锁定技，当你的判定区有【绥靖政策】时，你跳过其判定，直接执行其效果。",
+    "ww2_yinmou": "阴谋",
+    "ww2_yinmou_info": "你可以主动跳过出牌阶段。当你主动或被动失去出牌阶段时，你可以弃置一张手牌，指定一名武将牌正面朝上的其他角色，将其武将牌翻面。",
+    "ww2_baituan": "百团",
+    "ww2_baituan_info": "出牌阶段，你可以将两张花色相同的手牌当做一张【游击战】使用。",
+    "ww2_kuangwang": "狂妄",
+    "ww2_kuangwang_info": "出牌阶段，你可以将两张点数连续的手牌当做一张除了【谍报行动】以外的任意非延时类锦囊使用。",
+    "ww2_kongxi": "空袭",
+    "ww2_kongxi_info": "你使用锦囊无距离限制。",
+    "ww2_yuanzheng": "远征",
+    "ww2_yuanzheng_info": "出牌阶段，你可以弃掉一张基本牌，然后对一名攻击范围外的其他角色使用一张【杀】。",
+    "ww2_sishou": "死守",
+    "ww2_sishou_info": "当你体力值为1时，你可以弃置一张红色手牌或装备牌，视为打出一张【闪】。",
+    "ww2_haiya": "还牙",
+    "ww2_haiya_info": "每当你受到一次伤害，可判定一次，若结果为黑牌，则伤害来源必须弃两张手牌或受到你对其的一点伤害。",
+    "ww2_qingxi": "清洗",
+    "ww2_qingxi_info": "你在使用有伤害的群体锦囊前，可弃X张手牌并指定X名角色，使该锦囊对他们的伤害无法抵消。",
+    "ww2_duzhan": "督战",
+    "ww2_duzhan_info": "出牌阶段限一次，你可弃一张牌，令一名其他苏联角色选择：1.对你指定的其攻击范围内的其他角色出【杀】；2.给你一张锦囊牌；3.自减1点体力。",
+    "ww2_gongjian": "攻坚",
+    "ww2_gongjian_info": "当你的手牌数小于3时，你的【杀】无视对方防具。",
+    "ww2_yuanmou": "远谋",
+    "ww2_yuanmou_info": "出牌阶段，你可以将一张手牌作为“远谋”牌移出手牌，或替换已有的“远谋”牌。你的回合外，你可以使用或打出“远谋”牌；当你使用或打出“远谋”牌后，摸一张牌。",
+    "ww2_jiuhuo": "救火",
+    "ww2_jiuhuo_info": "出牌阶段限一次，你可以将任意数量的【闪】交给一名体力值为1的其他角色。",
+    "ww2_paoji": "炮击",
+    "ww2_paoji_info": "回合开始阶段，若你装备有武器，你可以使用一张手牌【杀】，指定你攻击范围内至多三名其他角色，这些角色依次结算；然后你弃置装备的武器牌，并失去本回合的出牌阶段。",
+    "ww2_renminzhanzheng": "人民战争",
+    "ww2_renminzhanzheng_info": "【游击战】对你无效；你可立即获得其他角色使用后的【游击战】。",
+    "ww2_tongyizhanxian": "统一战线",
+    "ww2_tongyizhanxian_info": "出牌阶段限一次，你可以将一张手牌交给另一名角色。若如此做，直到本回合结束，你们使用【杀】时，均可指定双方攻击范围内的角色为目标。",
+    "ww2_lunchijiuzhan": "论持久战",
+    "ww2_lunchijiuzhan_info": "出牌阶段，你可将一张红桃手牌当做【持久战】使用，每回合限用一次。",
+    "ww2_quxianjiuguo": "曲线救国",
+    "ww2_quxianjiuguo_info": "当你成为【杀】的目标时，可弃一张牌，令出杀的角色二选一：将这张【杀】的目标指定为其攻击范围内的另外一名角色，或者弃掉这张【杀】。",
+    "ww2_qinshangongrong": "亲善共荣",
+    "ww2_qinshangongrong_info": "当你受到伤害时，可给伤害来源一张手牌，然后立即摸两张牌。",
+    "ww2_jianbi": "坚壁",
+    "ww2_jianbi_info": "你不能成为【焦土攻势】的目标",
+    "ww2_qingye": "清野",
+    "ww2_qingye_info": "当你即将受到伤害时，你可以弃置两张装备牌，抵消此伤害中的 1 点。",
+    "ww2_xuanyan": "宣言",
+    "ww2_xuanyan_info": "出牌阶段限一次，你可以展示一张手牌并指定一种基本牌的牌名，从下家起依次询问所有其他同盟国角色是否愿意用一张该类基本牌与你展示的牌交换；有人愿意则交换并停止，否则你收回展示的牌。",
+    "ww2_zhaiquan": "债券",
+    "ww2_zhaiquan_info": "回合开始阶段，若你的体力上限减2大于你的手牌数，则摸牌阶段多摸一张牌。",
+    "ww2_youbang": "友邦",
+    "ww2_youbang_respond": "友邦",
+    "ww2_youbang_info": "主公技，当你需要使用或打出【杀】或【闪】时，你可以弃置一张手牌，然后依次询问其他同盟国角色是否打出一张对应的牌。若有角色打出，此牌视为由你使用或打出；若无人打出，你仍可正常使用或打出对应的牌。",
+    "ww2_hongliu": "洪流",
+    "ww2_hongliu_info": "出牌阶段，使用一次【装甲集群】后，你在该回合使用的所有【杀】和【会战】均伤害+1。",
+    "ww2_mengjin": "猛进",
+    "ww2_mengjin_info": "在你的出牌阶段，除你以外，只有濒死的角色才能使用【救】；其他角色不能使用【装甲集群】。",
+    "ww2_denglu": "登陆",
+    "ww2_denglu_info": "回合开始阶段，可进行一次判定：若结果为方片（天气条件合适），则此回合你对一名角色造成伤害时，可弃掉其一张装备牌；若为其他结果，你获得此判定牌，且本回合出牌阶段不能使用【杀】和【会战】。",
+    "ww2_xietiao": "协调",
+    "ww2_xietiao_info": "出牌阶段，你可以将任意数量的手牌以任意方式交给其他角色。若你给出的手牌多于一张，则你可以摸一张牌。",
+    "ww2_hewei": "合围",
+    "ww2_hewei_info": "出牌阶段限一次，你可以弃置两张黑色手牌，并选择至少一名位置连续的存活角色（不能选择全部存活角色）。直到你的下回合开始，被合围的角色与未被合围的角色之间的距离视为无限大。",
+    "ww2_duduan": "独断",
+    "ww2_duduan_info": "锁定技，当你获得额外回合时，本回合你无法使用【杀】。",
+    "ww2_qitu": "弃土",
+    "ww2_qitu_info": "当你受到伤害时，可弃两张牌抵消一点伤害。",
+    "ww2_dixi": "嫡系",
+    "ww2_dixi_info": "场上每有一名存活的中国角色，你的手牌上限便+2。",
+    "ww2_bingjian": "兵谏",
+    "ww2_bingjian_info": "中国角色可以在他们各自的出牌阶段给你至多两张【杀】或【会战】。",
+    "ww2_tiaoshu": "跳鼠",
+    "ww2_tiaoshu_info": "当你受到【杀】的伤害时，可与伤害来源拼点，若胜利则对方立即进入弃牌阶段。",
+    "ww2_maojin": "冒进",
+    "ww2_maojin_info": "出牌阶段限2次，你可以弃置任意张装备牌，然后摸等量的牌；若你以此法弃置过牌，你的回合结束阶段，将你的武将牌翻面。",
+    "ww2_yusui": "玉碎",
+    "ww2_yusui_info": "当你体力值为1时，所有红色手牌均可当做【杀】，且一回合内使用【杀】的次数不限。",
+    "ww2_huitian": "回天",
+    "ww2_huitian_info": "当你被从濒死状态救回时，立即摸两张牌。",
+    "ww2_qinhuang": "勤皇",
+    "ww2_qinhuang_info": "当你受到伤害后，若你的体力值大于0，其他武将牌正面朝上的日本角色可以依次交给你一张【救】，然后将其武将牌翻面。",
+    "ww2_langqun": "狼群",
+    "ww2_langqun_info": "出牌阶段，可以将你的任意一张黑色的基本牌或装备牌当做【战略封锁】使用；你可以对与你距离2以内的角色使用【战略封锁】。",
+    "ww2_yazhi": "压制",
+    "ww2_yazhi_info": "锁定技，你使用的【杀】目标满足以下任一条件时，此【杀】不可被闪避：1.目标角色的手牌数大于或等于你的体力值；2.目标角色的手牌数小于或等于你的攻击范围。",
+    "ww2_nixi": "逆袭",
+    "ww2_nixi_info": "当你即将受到伤害时，伤害来源获得一枚「逆袭」标记（可叠加）。当你对有「逆袭」标记的角色造成伤害时，此伤害+1，然后移除其一枚「逆袭」标记。",
+    "ww2_jiemi": "解密",
+    "ww2_jiemi_info": "出牌阶段，你可将任意红色手牌当做【破译】使用。",
+    "ww2_poxi_info": "锁定技，【游击战】对你无效；你使用【游击战】时，可以令一名角色不受影响，或令所有其他角色正常受影响。",
+    "ww2_yuanmou_play": "远谋牌",
+    "ww2_yuanmou_draw": "远谋",
+    "ww2_benxi": "奔袭",
+    "ww2_benxi_info": "锁定技，当你没有装备武器时，你与其他角色的距离-1。",
+    "ww2_hanhen": "含恨",
+    "ww2_hanhen_info": "锁定技，你不能使用【会战】、【装甲集群】和武器牌。",
+    "ww2_jiuwang": "救亡",
+    "ww2_jiuwang_info": "限定技，当你处于濒死状态时，你可以弃置所有牌，然后复原你的武将牌，摸三张牌，将体力回复至3点，并且失去技能「含恨」，获得技能「解放」：在你的出牌阶段或回合外，当一名其他角色成为【杀】的目标并结算后，你可以立即对其使用一张【杀】。每回合对一名角色只能使用一次。",
+    "ww2_jiefang": "解放",
+    "ww2_jiefang_info": "在你的出牌阶段或回合外，当一名其他角色成为【杀】的目标并结算后，你可以立即对其使用一张【杀】。每回合对一名角色只能使用一次。",
+    "ww2_poxi": "破袭"
+  }
+}

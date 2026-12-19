@@ -1,0 +1,65 @@
+[
+  {
+    "id": "germany",
+    "short": "德",
+    "name": "德国",
+    "nature": "thunder",
+    "color": "#4A4A4A"
+  },
+  {
+    "id": "italy",
+    "short": "意",
+    "name": "意大利",
+    "nature": "wood",
+    "color": "#2E7D32"
+  },
+  {
+    "id": "japan",
+    "short": "日",
+    "name": "日本",
+    "nature": "qun",
+    "color": "#B71C1C"
+  },
+  {
+    "id": "usa",
+    "short": "美",
+    "name": "美国",
+    "nature": "water",
+    "color": "#1565C0"
+  },
+  {
+    "id": "uk",
+    "short": "英",
+    "name": "英国",
+    "nature": "soil",
+    "color": "#1A237E"
+  },
+  {
+    "id": "ussr",
+    "short": "苏",
+    "name": "苏联",
+    "nature": "shen",
+    "color": "#C62828"
+  },
+  {
+    "id": "china",
+    "short": "中",
+    "name": "中国",
+    "nature": "key",
+    "color": "#EF6C00"
+  },
+  {
+    "id": "france",
+    "short": "法",
+    "name": "法国",
+    "nature": "water",
+    "color": "#1F4E9C"
+  },
+  {
+    "id": "neutral",
+    "short": "中",
+    "name": "中立",
+    "nature": "devil",
+    "color": "#757575"
+  }
+]

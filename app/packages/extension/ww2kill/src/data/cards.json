@@ -1,0 +1,115 @@
+{
+  "card": {
+    "ww2_huizhan": {
+      "type": "trick",
+      "connect": true
+    },
+    "ww2_jungongdongyuan": {
+      "type": "trick",
+      "connect": true
+    },
+    "ww2_youjungongji": {
+      "type": "trick",
+      "connect": true
+    },
+    "ww2_zhanchangbuji": {
+      "type": "trick",
+      "connect": true
+    },
+    "ww2_zhanluefengsuo": {
+      "type": "delay",
+      "connect": true
+    },
+    "ww2_chijiuzhan": {
+      "type": "trick",
+      "connect": true
+    },
+    "ww2_jiu": {
+      "type": "basic",
+      "connect": true
+    },
+    "ww2_sha": {
+      "type": "basic",
+      "connect": true
+    },
+    "ww2_youjizhan": {
+      "type": "trick",
+      "connect": true
+    },
+    "ww2_paohuofugai": {
+      "type": "trick",
+      "connect": true
+    },
+    "ww2_jiaotugongshi": {
+      "type": "trick",
+      "connect": true
+    },
+    "ww2_poyi": {
+      "type": "trick",
+      "connect": true
+    },
+    "ww2_suijingzhengce": {
+      "type": "delay",
+      "connect": true
+    },
+    "ww2_jiaohuo": {
+      "type": "trick",
+      "connect": true
+    },
+    "ww2_zhuangjia": {
+      "type": "basic",
+      "connect": true
+    },
+    "ww2_diebaoxingdong": {
+      "type": "trick",
+      "connect": true
+    },
+    "ww2_shan": {
+      "type": "basic",
+      "connect": true
+    },
+    "ww2_shandianzhan": {
+      "type": "delay",
+      "connect": true
+    }
+  },
+  "translate": {
+    "ww2_huizhan": "会战",
+    "ww2_huizhan_info": "出牌阶段，对除你以外任意一名角色使用。由目标角色开始，双方轮流打出一张【杀】，首先不出【杀】的一方受到一点伤害。",
+    "ww2_jungongdongyuan": "军工动员",
+    "ww2_jungongdongyuan_info": "出牌阶段，对所有角色使用。你从牌堆顶亮出等同于现存角色数量的牌，每名角色依次选择并获得其中一张。",
+    "ww2_youjungongji": "友军攻击",
+    "ww2_youjungongji_info": "出牌阶段，对装备区里有武器牌的一名其他角色使用。该角色需对其攻击范围内一名由你指定的角色打出一张【杀】，否则将其装备区里的武器牌交给你。",
+    "ww2_zhanchangbuji": "战场补给",
+    "ww2_zhanchangbuji_info": "出牌阶段，对你自己使用，摸两张牌。",
+    "ww2_zhanluefengsuo": "战略封锁",
+    "ww2_zhanluefengsuo_info": "出牌阶段，对距离为1的一名角色使用。将【战略封锁】横置于该角色的判定区里。若判定结果不为梅花，则跳过该角色的摸牌阶段。",
+    "ww2_chijiuzhan": "持久战",
+    "ww2_chijiuzhan_info": "出牌阶段，对所有角色使用，各回复1点体力。",
+    "ww2_jiu": "救",
+    "ww2_jiu_info": "出牌阶段，对自己使用，回复1点体力；或当一名角色处于濒死状态时，对其使用，回复1点体力。",
+    "ww2_sha": "杀",
+    "ww2_sha_info": "出牌阶段，对攻击范围内的一名角色使用。目标角色需打出一张【闪】，否则受到1点伤害。",
+    "ww2_youjizhan": "游击战",
+    "ww2_youjizhan_info": "出牌阶段，对除你以外的所有角色使用，目标角色需依次打出一张【杀】，否则受到1点伤害。",
+    "ww2_paohuofugai": "炮火覆盖",
+    "ww2_paohuofugai_info": "出牌阶段，对除你以外的所有角色使用，目标角色需依次打出一张【闪】，否则受到1点伤害。",
+    "ww2_jiaotugongshi": "焦土攻势",
+    "ww2_jiaotugongshi_info": "出牌阶段，对除你以外任意一名角色使用。弃掉该角色的一张牌。",
+    "ww2_poyi": "破译",
+    "ww2_poyi_info": "选择一名有手牌的角色，猜测某一张手牌的颜色，该角色需展示这张手牌。若猜对则可继续猜测，直至猜错为止。在此之后，猜测的第一张手牌和之后猜对颜色的手牌必须正面朝上放置，直至进入弃牌堆或被其他角色拿走。",
+    "ww2_suijingzhengce": "绥靖政策",
+    "ww2_suijingzhengce_info": "出牌阶段，对除你以外任意一名角色使用。将【绥靖政策】横置于该角色的判定区里。若判定结果不为红桃，则跳过该角色的出牌阶段。",
+    "ww2_jiaohuo": "缴获",
+    "ww2_jiaohuo_info": "出牌阶段，对除你以外、与你距离1以内的一名角色使用。获得该角色的一张牌。",
+    "ww2_zhuangjia": "装甲集群",
+    "ww2_zhuangjia_info": "出牌阶段对自己使用后，本回合使用的下一张【杀】伤害+1。在你的回合外，可用来抵消红色牌造成的伤害。",
+    "ww2_diebaoxingdong": "谍报行动",
+    "ww2_diebaoxingdong_info": "在目标锦囊生效前，抵消其对一名角色产生的效果。",
+    "ww2_shan": "闪",
+    "ww2_shan_info": "当你成为【杀】的目标时，打出一张【闪】以抵消之。",
+    "ww2_shandianzhan": "闪电战",
+    "ww2_shandianzhan_info": "出牌阶段，对一名其他角色使用。你进行判定：若结果为黑色牌，你于弃牌阶段结束后获得一个额外回合。此回合内，你与该角色的距离视为1；你使用锦囊牌时只能使用【焦土攻势】和【谍报行动】（仍可使用基本牌和装备牌）；你使用【杀】或【焦土攻势】只能以该角色为唯一目标。若结果为红桃，你将此牌交给该角色；其他结果无事发生。"
+  },
+  "list": []
+}

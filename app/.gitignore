@@ -1,0 +1,29 @@
+dist
+output
+node_modules
+package-lock.json
+
+# 大型媒体资源不纳入 git 管理（工作区文件保留）
+apps/core/audio
+apps/core/image
+
+# IDE
+.idea/
+.vscode/
+
+# Cloudflare CLI 本地缓存
+.wrangler/
+
+# macOS
+._*
+.Spotlight-V100
+.Trashes
+.DS_Store
+.DS_Store?
+
+# Windows
+ehthumbs.db
+Thumbs.db
+
+# Skill for private use
+.agents/skills/*-selfuse

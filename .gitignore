@@ -1,0 +1,51 @@
+# Dependencies & caches
+node_modules/
+.pnpm-store/
+.cache/
+.venv-ocr/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Build outputs
+app/dist/
+app/dist-lite/
+app/apps/core/dist/
+app/apps/core/extension/
+app/packages/server/dist/
+*.map
+
+# Local runtime data & secrets
+data/
+*.sqlite
+*.sqlite-*
+*.db
+.env
+.env.*
+
+# Copyrighted media assets (installed optionally via scripts/install-media.sh)
+app/packages/extension/ww2kill/image/character-photo/
+app/packages/extension/ww2kill/image/card/
+app/packages/extension/ww2kill/image/card-detail/
+app/packages/extension/ww2kill/audio/skill/
+app/packages/extension/ww2kill/audio/bgm/
+app/apps/core/image/character/
+app/apps/core/audio/card/
+app/apps/core/audio/skill/
+ww2kill-media-pack*.tar.gz
+ww2kill-media-pack*/
+
+# Internal / non-opensource workspace directories
+.local/
+.agents/
+.deploy-stage/
+_ref/
+ai-refine/
+assets/
+design/
+downloads/
+output/
+screenshots/
+tools/
+ui-restore-profiles/
+AGENTS.md

@@ -1,0 +1,11 @@
+# 依赖、构建产物与可选版权素材不入库（保留 UI 框/按钮/登录背景/字体与基础音效）
+node_modules/
+dist/
+image/character-photo/
+image/card/
+image/card-detail/
+audio/skill/
+audio/bgm/
+*.log
+.DS_Store
+__pycache__/

@@ -1,0 +1,8 @@
+{
+	"compilerOptions": {
+		"baseUrl": ".",
+		"paths": {
+			"noname": ["./noname-stub.ts"]
+		}
+	}
+}

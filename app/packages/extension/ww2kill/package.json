@@ -1,0 +1,19 @@
+{
+	"name": "@noname-extension/ww2kill",
+	"author": "ww2-kill-game",
+	"license": "GPL-3.0-only",
+	"type": "module",
+	"scripts": {
+		"build": "vite build",
+		"build:watch": "vite build --watch --mode development",
+		"test": "tsx tests/core.test.ts && tsx tests/data.test.ts && tsx --tsconfig tests/tsconfig.json tests/config.test.ts && tsx --tsconfig tests/tsconfig.json tests/mode.test.ts"
+	},
+	"dependencies": {
+		"noname": "workspace:*"
+	},
+	"devDependencies": {
+		"tsx": "^4.21.0",
+		"vite": "^7.3.1",
+		"vite-plugin-static-copy": "^3.2.0"
+	}
+}
