@@ -2734,10 +2734,10 @@ function showAbout(): void {
 	inner.appendChild(mk("p", "", "《二战杀》在线版基于开源项目《无名杀》二次开发，遵循 GNU General Public License v3.0（GPLv3）开放源代码。项目目前以非商业方式运营，仅供学习、交流与好友娱乐；该非商业说明仅为项目运营声明，不构成对 GPLv3 许可条款的额外限制。"));
 	const srcLine = mk("p", "", "开源代码仓库（GPLv3，不含版权图片与音频素材，支持 git clone 后一键本地启动）：");
 	const srcLink = document.createElement("a");
-	srcLink.href = "https://github.com/vansteve911/ww2-kill-game";
+	srcLink.href = "https://github.com/vansteve911/ww2-kill-card-game";
 	srcLink.target = "_blank";
 	srcLink.rel = "noopener noreferrer";
-	srcLink.textContent = "https://github.com/vansteve911/ww2-kill-game";
+	srcLink.textContent = "https://github.com/vansteve911/ww2-kill-card-game";
 	srcLink.style.cssText = "color:#f3cb74; text-decoration:underline; font-weight:700;";
 	srcLine.appendChild(srcLink);
 	inner.appendChild(srcLine);

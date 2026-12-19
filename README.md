@@ -10,8 +10,8 @@
 
 ```bash
 # 1. 克隆仓库
-git clone <你的仓库地址> ww2-kill-game
-cd ww2-kill-game
+git clone https://github.com/vansteve911/ww2-kill-card-game.git
+cd ww2-kill-card-game
 
 # 2. 一键安装依赖并构建（无需任何额外素材即可直接运行）
 bash scripts/setup.sh
