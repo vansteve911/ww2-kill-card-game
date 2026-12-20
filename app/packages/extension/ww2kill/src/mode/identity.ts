@@ -10,6 +10,11 @@ import { installMujianGift } from "../skills/index.js";
 import { mountWaitingRoomBar, unmountWaitingRoomBar } from "../ui/waitingRoomBar.js";
 import { setupGameOverConfirmControl } from "../ui/landing.js";
 import { initOnlineArena } from "./onlineArena.js";
+import {
+	classifyCardBehavior,
+	computeBlindIdentityAttitude,
+	recordIdentityBehavior,
+} from "../ai/identity-inference.js";
 
 export const IDENTITY_MODE = "ww2identity";
 
@@ -181,6 +186,36 @@ function installRuntime(): void {
 				}
 			}
 			checkIdentityOver();
+		},
+	};
+	// 身份局盲身份行为推断监听：根据单目标进攻/救护/造成伤害更新公开倾向分（群体牌不误判）。
+	(lib.skill as any).ww2_identity_inference = {
+		charlotte: true,
+		forced: true,
+		popup: false,
+		silent: true,
+		trigger: { player: ["useCardToPlayered", "damageSource"] },
+		filter(event: any, player: any) {
+			if (!player || player.isZhu || player.identityShown) return false;
+			if (event.name === "useCardToPlayered") {
+				return !!(event.target && event.target !== player && classifyCardBehavior(event.card?.name));
+			}
+			if (event.name === "damage") {
+				const cardName = event.card?.name;
+				if (cardName === "nanman" || cardName === "wanjian") return false;
+				return !!(event.player && event.player !== player && (event.num || 0) > 0);
+			}
+			return false;
+		},
+		async content(event: any, trigger: any, player: any) {
+			if (trigger.name === "useCardToPlayered") {
+				const beh = classifyCardBehavior(trigger.card?.name);
+				if (beh && trigger.target) {
+					recordIdentityBehavior(player, trigger.target, beh.kind, beh.weight);
+				}
+			} else if (trigger.name === "damage" && trigger.player) {
+				recordIdentityBehavior(player, trigger.player, "harm", 3 * Math.max(1, trigger.num || 1));
+			}
 		},
 	};
 	// 闪电战来源
@@ -381,7 +416,7 @@ function installRuntime(): void {
 	installMujianGift();
 }
 
-const RUNTIME_SKILLS = ["ww2_identity_rules", "ww2_shandian_mark", "ww2_jiu", "ww2_jiu_guard", "ww2_hetan_damage", "ww2_damage_cancel_clear", "ww2_nixi_buff", "ww2_nixi_clear", "ww2_mujian_gift", "ww2_voice_cues"];
+const RUNTIME_SKILLS = ["ww2_identity_rules", "ww2_identity_inference", "ww2_shandian_mark", "ww2_jiu", "ww2_jiu_guard", "ww2_hetan_damage", "ww2_damage_cancel_clear", "ww2_nixi_buff", "ww2_nixi_clear", "ww2_mujian_gift", "ww2_voice_cues"];
 function addRuntimeSkills(player: any): void {
 	for (const s of RUNTIME_SKILLS) {
 		try {
@@ -420,12 +455,15 @@ const mode: any = {
 	get: {
 		rawAttitude(from: any, to: any) {
 			if (!from || !to) return 0;
-			const a = from.identity;
-			const b = to.identity;
-			if (a === "zhu" || a === "zhong") return b === "fan" || b === "nei" ? -6 : b === "zhu" || b === "zhong" ? 6 : 0;
-			if (a === "fan") return b === "zhu" || b === "zhong" ? -6 : b === "fan" ? 5 : 0;
-			if (a === "nei") return b === "zhu" ? 0 : -2;
-			return 0;
+			if (isTestMode()) {
+				const a = from.identity;
+				const b = to.identity;
+				if (a === "zhu" || a === "zhong") return b === "fan" || b === "nei" ? -6 : b === "zhu" || b === "zhong" ? 6 : 0;
+				if (a === "fan") return b === "zhu" || b === "zhong" ? -6 : b === "fan" ? 5 : 0;
+				if (a === "nei") return b === "zhu" ? 0 : -2;
+				return 0;
+			}
+			return computeBlindIdentityAttitude(from, to, game.players || [], game.dead || []);
 		},
 	},
 
@@ -588,6 +626,7 @@ const mode: any = {
 					if (p.node?.identity?.dataset) p.node.identity.dataset.color = "";
 				}
 				p.ai.shown = p.isZhu ? 1 : 0;
+				p.storage.ww2IdentityBias = 0;
 				if (seats) p.storage.ww2TestSeat = i + 1;
 				p.storage.ww2Controller = onlineHost
 					? p === game.me || !!p.ws
