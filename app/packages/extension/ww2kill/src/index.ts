@@ -22,6 +22,7 @@ import { installEquipmentCards } from "./ui/equipmentCards.js";
 import { installAudioOverrides, installEquipSfx } from "./ui/audioOverrides.js";
 import { installSkillAudio, wrapSkillImpl } from "./ui/skillAudio.js";
 import { installMobileLayout } from "./ui/mobile.js";
+import { installAndroidDownloadPrompt } from "./ui/androidDownload.js";
 import { installSongtiFont } from "./ui/songtiFont.js";
 import { installWw2Landing } from "./ui/landing.js";
 import { unmountWaitingRoomBar } from "./ui/waitingRoomBar.js";
@@ -376,6 +377,12 @@ export default function (): importExtensionConfig {
 				installMobileLayout();
 			} catch (e) {
 				console.error("移动端适配初始化失败", e);
+			}
+			// 安卓浏览器访问时推荐下载安卓 APK 客户端
+			try {
+				installAndroidDownloadPrompt();
+			} catch (e) {
+				console.error("安卓下载引导初始化失败", e);
 			}
 			// 滚动事件日志 + 武将技能按钮
 			try {

@@ -95,6 +95,50 @@ createApp({
 			return reply.send({ success: true, data: { rooms: list } });
 		});
 
+		// 安卓客户端 APK 与版本清单路由（优先从 WW2_DOWNLOADS_DIR / <ROOT>/downloads 读取，兼容生产环境 /srv/ww2kill/downloads）。
+		const resolveDownloadsFile = filename => {
+			const candidates = [
+				process.env.WW2_DOWNLOADS_DIR ? path.join(process.env.WW2_DOWNLOADS_DIR, filename) : "",
+				path.join(ROOT, "downloads", filename),
+				path.resolve(distDir, "..", "downloads", filename),
+			].filter(Boolean);
+			for (const p of candidates) {
+				if (fs.existsSync(p)) return p;
+			}
+			return null;
+		};
+		const handleApkDownload = async (_request, reply) => {
+			const apkPath = resolveDownloadsFile("ww2kill-android.apk");
+			if (!apkPath) {
+				return reply.code(404).send({ success: false, error: "安卓安装包暂未就绪" });
+			}
+			const stat = fs.statSync(apkPath);
+			reply.header("Content-Type", "application/vnd.android.package-archive");
+			reply.header("Content-Disposition", 'attachment; filename="ww2kill-android.apk"');
+			reply.header("Content-Length", stat.size);
+			reply.header("Cache-Control", "no-cache");
+			return reply.send(fs.createReadStream(apkPath));
+		};
+		app.get("/downloads/ww2kill-android.apk", handleApkDownload);
+		app.get("/download/ww2kill-android.apk", handleApkDownload);
+		app.get("/api/android/version", async (_request, reply) => {
+			reply.header("Cache-Control", "no-cache");
+			const metaPath = resolveDownloadsFile("android-version.json");
+			if (metaPath) {
+				try {
+					const data = JSON.parse(fs.readFileSync(metaPath, "utf8"));
+					return reply.send(data);
+				} catch {}
+			}
+			return reply.send({
+				versionCode: 1,
+				versionName: "1.0.0",
+				apkUrl: "/downloads/ww2kill-android.apk",
+				notes: "",
+				force: false,
+			});
+		});
+
 		app.all("/api/*", (request, reply) => {
 			// Fastify 已解析 JSON body；账户处理函数复用原始 Node req/res。
 			request.raw.body = request.body;

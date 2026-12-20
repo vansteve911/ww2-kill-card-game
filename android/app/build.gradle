@@ -1,0 +1,58 @@
+plugins {
+    id 'com.android.application'
+}
+
+def signingProps = new Properties()
+def signingFile = rootProject.file('../.local/android-signing.properties')
+if (signingFile.exists()) {
+    signingFile.withInputStream { signingProps.load(it) }
+}
+
+android {
+    namespace 'com.vansteve911.ww2kill'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.vansteve911.ww2kill"
+        minSdk 23
+        targetSdk 34
+        versionCode 1
+        versionName "1.0.0"
+
+        def gameUrl = project.findProperty("WW2_GAME_URL") ?: "https://ww2.vansteve911.com"
+        buildConfigField "String", "GAME_URL", "\"${gameUrl}\""
+    }
+
+    buildFeatures {
+        buildConfig true
+    }
+
+    signingConfigs {
+        release {
+            def storePath = System.getenv("WW2_KEYSTORE_PATH") ?: signingProps.getProperty("storeFile")
+            if (storePath) {
+                storeFile rootProject.file(storePath)
+                storePassword System.getenv("WW2_KEYSTORE_PASSWORD") ?: signingProps.getProperty("storePassword")
+                keyAlias System.getenv("WW2_KEY_ALIAS") ?: signingProps.getProperty("keyAlias")
+                keyPassword System.getenv("WW2_KEY_PASSWORD") ?: signingProps.getProperty("keyPassword")
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            shrinkResources false
+            if (signingConfigs.release.storeFile != null && signingConfigs.release.storeFile.exists()) {
+                signingConfig signingConfigs.release
+            } else {
+                signingConfig signingConfigs.debug
+            }
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}

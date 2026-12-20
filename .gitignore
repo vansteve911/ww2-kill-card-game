@@ -13,6 +13,14 @@ app/dist-lite/
 app/apps/core/dist/
 app/apps/core/extension/
 app/packages/server/dist/
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+*.apk
+*.aab
+*.jks
+*.keystore
 *.map
 
 # Local runtime data & secrets

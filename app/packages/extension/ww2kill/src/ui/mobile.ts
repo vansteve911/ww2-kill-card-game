@@ -73,16 +73,23 @@ export function isMobileLiteMode(): boolean {
 	return coarse || shortLandscape;
 }
 
+export function isAndroidWrapperApp(): boolean {
+	if (typeof navigator === "undefined") return false;
+	return /WW2KillApp/i.test(navigator.userAgent || "");
+}
+
 function syncMobileClass(): void {
 	if (typeof document === "undefined") return;
-	const active = isMobileLiteMode();
+	const active = isMobileLiteMode() || isAndroidWrapperApp();
 	document.documentElement.classList.toggle("ww2-mobile", active);
+	document.documentElement.classList.toggle("ww2-android-app", isAndroidWrapperApp());
 	document.documentElement.style.setProperty("--ww2-vh", `${window.innerHeight * 0.01}px`);
 	syncFullscreenButton();
 }
 
 export function isPwaStandalone(): boolean {
 	if (typeof window === "undefined") return false;
+	if (isAndroidWrapperApp()) return true;
 	const nav: any = navigator;
 	if (nav?.standalone === true) return true;
 	try {
@@ -556,6 +563,10 @@ export function installMobileLayout(): void {
 		#${FULLSCREEN_BTN_ID}:hover,
 		#${FULLSCREEN_BTN_ID}:active {
 			background: #6e4931 !important;
+		}
+		html.ww2-android-app #${FULLSCREEN_BTN_ID},
+		html.ww2-android-app #${GAME_FULLSCREEN_BTN_ID} {
+			display: none !important;
 		}
 
 		/* 日志/聊天折叠抽屉：不遮挡操作区 */

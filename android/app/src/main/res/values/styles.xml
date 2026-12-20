@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.WW2Kill" parent="@android:style/Theme.Black.NoTitleBar.Fullscreen">
+        <item name="android:windowBackground">@color/ww2_bg</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:statusBarColor">@color/ww2_bg</item>
+        <item name="android:navigationBarColor">@color/ww2_bg</item>
+    </style>
+
+    <color name="ww2_bg">#0C0906</color>
+</resources>
