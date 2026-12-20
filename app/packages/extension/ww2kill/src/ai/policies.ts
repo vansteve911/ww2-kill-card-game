@@ -154,7 +154,7 @@ export function shouldReduceDamage(player: any, damage: number, options: { lowHp
 /** 弃土：致命/低血时必用；健康血量时若手牌或装备中有至少 2 张非高价值牌（非【救】/【抵消】且价值 <= 5），也积极发动抵消伤害。 */
 export function shouldUseQitu(player: any, damage: number): boolean {
 	if (!player) return false;
-	const allCards = getCards(player, "he");
+	const allCards = cardsOf(player, "he");
 	if (allCards.length < 2) return false;
 	if (shouldReduceDamage(player, damage)) return true;
 	const expendable = allCards.filter(
