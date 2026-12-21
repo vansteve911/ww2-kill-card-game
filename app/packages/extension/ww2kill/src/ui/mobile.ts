@@ -9,6 +9,7 @@ import { lib, game, _status } from "noname";
 const STYLE_ID = "ww2-mobile-style";
 const FULLSCREEN_BTN_ID = "ww2-mobile-fullscreen";
 const GAME_FULLSCREEN_BTN_ID = "ww2-game-fullscreen-btn";
+const ANDROID_EXIT_BTN_ID = "ww2-android-exit-btn";
 const WANT_FULLSCREEN_KEY = "ww2kill_want_fullscreen";
 
 let orientationTried = false;
@@ -411,6 +412,33 @@ export function syncFullscreenButton(): void {
 	const active = document.documentElement.classList.contains("ww2-mobile");
 	const onLanding = Boolean(document.getElementById("ww2-landing"));
 	const loading = Boolean(document.getElementById("ww2-loading-screen"));
+
+	// 安卓客户端主界面左上角（钢铁框外）：提供「退出游戏」按钮。
+	const showAndroidExit = isAndroidWrapperApp() && onLanding && !loading;
+	let exitBtn = document.getElementById(ANDROID_EXIT_BTN_ID) as HTMLButtonElement | null;
+	if (!showAndroidExit) {
+		exitBtn?.remove();
+	} else {
+		if (!exitBtn) {
+			exitBtn = document.createElement("button");
+			exitBtn.id = ANDROID_EXIT_BTN_ID;
+			exitBtn.type = "button";
+			exitBtn.textContent = "退出游戏";
+			exitBtn.title = "退出游戏";
+			exitBtn.setAttribute("aria-label", "退出游戏");
+			exitBtn.onclick = e => {
+				e.stopPropagation();
+				const bridge: any = (window as any).WW2KillAndroid;
+				if (bridge && typeof bridge.exitApp === "function") {
+					bridge.exitApp();
+				} else {
+					try { window.close(); } catch {}
+				}
+			};
+			document.body.appendChild(exitBtn);
+		}
+	}
+
 	// 浮动全屏按钮仅在非 PWA 的主菜单左上角展示；对局内已放置在左上角「🎵」按钮右侧。
 	const show = active && !pwa && !loading && onLanding;
 	let btn = document.getElementById(FULLSCREEN_BTN_ID) as HTMLButtonElement | null;
@@ -539,8 +567,9 @@ export function installMobileLayout(): void {
 			bottom: 3px !important;
 		}
 
-		/* 横屏全屏按钮（主菜单左上角，与对局内左上角全屏按钮样式统一） */
-		#${FULLSCREEN_BTN_ID} {
+		/* 横屏全屏按钮 / 安卓端主界面退出游戏按钮（主菜单左上角，钢铁框外） */
+		#${FULLSCREEN_BTN_ID},
+		#${ANDROID_EXIT_BTN_ID} {
 			position: fixed !important;
 			top: max(6px, env(safe-area-inset-top)) !important;
 			left: max(8px, env(safe-area-inset-left)) !important;
@@ -561,7 +590,9 @@ export function installMobileLayout(): void {
 			box-shadow: 0 3px 10px #0007, inset 0 0 0 1px #2c1c13 !important;
 		}
 		#${FULLSCREEN_BTN_ID}:hover,
-		#${FULLSCREEN_BTN_ID}:active {
+		#${FULLSCREEN_BTN_ID}:active,
+		#${ANDROID_EXIT_BTN_ID}:hover,
+		#${ANDROID_EXIT_BTN_ID}:active {
 			background: #6e4931 !important;
 		}
 		html.ww2-android-app #${FULLSCREEN_BTN_ID},

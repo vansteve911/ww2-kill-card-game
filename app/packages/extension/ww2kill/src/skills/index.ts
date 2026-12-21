@@ -542,6 +542,7 @@ export const skillImpl: Record<string, any> = {
 		audio: "ext:ww2kill/audio/skill:2",
 		enable: "phaseUse",
 		filter(event, player) {
+			if (player.getCardUsable("sha") <= 0) return false;
 			const basics = player.getCards("h", c => get.type(c) === "basic");
 			const shas = player.getCards("h", c => c.name === "sha");
 			return basics.some(b => shas.some(s => s !== b));
@@ -560,7 +561,7 @@ export const skillImpl: Record<string, any> = {
 						get.type(c) === "basic" &&
 						player.countCards("h", (s: any) => s.name === "sha" && s !== c) > 0
 				)
-				.set("ai", (card: any) => giveAwayScore(card, player))
+				.set("ai", (card: any) => discardScore(card, player))
 				.forResult();
 			if (!basicResult || !basicResult.bool) return;
 			const shaResult = await player
@@ -588,7 +589,23 @@ export const skillImpl: Record<string, any> = {
 				delete player.storage.ww2YuanzhengTarget;
 			}
 		},
-		ai: { order: 4, result: { target_use: (p: any, t: any) => enemyTargetUseScore(p, t, { sha: true }) } },
+		ai: {
+			order: 4,
+			result: {
+				target_use(p: any, t: any) {
+					if (p.getCardUsable("sha") <= 0) return 0;
+					const shas = p.getCards("h", (c: any) => c.name === "sha");
+					const basics = p.getCards("h", (c: any) => get.type(c) === "basic");
+					const expendable = basics.filter((b: any) => {
+						if (!shas.some((s: any) => s !== b)) return false;
+						if (b.name === "tao" && p.hp < p.maxHp) return false;
+						return true;
+					});
+					if (!expendable.length) return 0;
+					return enemyTargetUseScore(p, t, { sha: true });
+				},
+			},
+		},
 	},
 	/** 华西列夫斯基·调遣：出牌阶段限一次，与一名角色随机交换一张手牌。 */
 	ww2_diaoqian: {
